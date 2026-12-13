@@ -1,0 +1,295 @@
+{
+  "profile": {
+    "name": "Zainab Ijaz",
+    "tag": "Hello, I’m",
+    "roles": [
+      "Network & Cloud Security",
+      "Cybersecurity Analyst",
+      "Network Engineer",
+      "Security Researcher"
+    ],
+    "lead": "I focus on cybersecurity analysis, network and cloud security, and practical security assessments. My work and hands-on labs span firewall administration, Microsoft Azure security, vulnerability assessment, infrastructure hardening and SIEM-based monitoring.",
+    "tagline": "Cloud & Network Security Engineer | Security Researcher",
+    "photo": "assets/uploads/profile.webp"
+  },
+  "skills": {
+    "groups": [
+      [
+        "Network Security",
+        "Firewall Configuration",
+        "Palo Alto Firewalls",
+        "Fortinet FortiGate",
+        "Cisco Routing & Switching",
+        "VPN (IPsec / SSL)",
+        "VLAN & Segmentation"
+      ],
+      [
+        "Cloud Security",
+        "Microsoft Azure Security",
+        "Azure Administration",
+        "Identity & Access Management",
+        "Network Security Groups",
+        "Cloud Monitoring"
+      ],
+      [
+        "Secure Network Design",
+        "Network Monitoring",
+        "SIEM",
+        "Threat Detection",
+        "Security Hardening",
+        "Vulnerability Management",
+        "Incident Response",
+        "Cloud Compliance"
+      ]
+    ]
+  },
+  "about": {
+    "text": "I'm Zainab Ijaz, a cybersecurity-focused professional with hands-on exposure to network security, cloud security and security analysis. I have worked with networking and infrastructure concepts including routing, switching, firewalls, VPNs and network segmentation, alongside Microsoft Azure administration and cloud security controls. My cybersecurity practice includes vulnerability assessment, reconnaissance, security-risk analysis, log monitoring with Wazuh SIEM and documenting findings. I enjoy investigating how systems can be better protected and applying practical security principles to build more resilient environments."
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "title": "FortiGate SD-WAN Performance SLA",
+      "category": "Network Security",
+      "summary": "Performance SLA (WAN_SLA) that monitors WAN latency, jitter and packet loss to support SD-WAN failover.",
+      "meta": "WAN Link Monitoring & Failover Configuration",
+      "tools": [
+        "FortiGate",
+        "SD-WAN"
+      ],
+      "body": "Configured a Performance SLA named WAN_SLA to monitor WAN link quality using an active Ping probe to 8.8.8.8 across all SD-WAN members. The setup monitors latency, jitter and packet loss to help assess link health and support failover decisions.",
+      "points": [
+        "Active Ping probe targeting 8.8.8.8",
+        "Latency and jitter thresholds: 5 ms each",
+        "Packet-loss threshold: 0%; check interval: 500 ms",
+        "Failure / restore checks and static-route update action"
+      ],
+      "tags": [
+        "FortiGate",
+        "SD-WAN",
+        "Performance SLA",
+        "WAN Monitoring",
+        "Failover"
+      ],
+      "image": "assets/uploads/project-1.webp",
+      "alt": "FortiGate SD-WAN Performance SLA configuration showing WAN_SLA settings"
+    },
+    {
+      "id": "project-2",
+      "title": "Enterprise Network Infrastructure",
+      "category": "Network Infrastructure",
+      "summary": "Multi-branch enterprise topology in GNS3 with ISP uplinks, firewalls, routing and switching.",
+      "meta": "Multi-Branch Network Design & Connectivity",
+      "tools": [
+        "GNS3",
+        "Routing & Switching"
+      ],
+      "body": "Designed and documented an enterprise network topology in GNS3, connecting multiple branch environments with ISP uplinks, centralized services, firewall infrastructure and cloud connectivity. The design illustrates a segmented, multi-site network with dedicated routing and switching paths.",
+      "points": [
+        "Multi-branch topology with redundant ISP connectivity",
+        "Branch routers, access switches and inter-site links",
+        "Firewall, NAT and centralized management components",
+        "Cloud, web-camera and branch service connectivity"
+      ],
+      "tags": [
+        "GNS3",
+        "Enterprise Networking",
+        "Routing",
+        "Switching",
+        "Firewall",
+        "Multi-Branch"
+      ],
+      "image": "assets/uploads/project-2.webp",
+      "alt": "Enterprise network infrastructure topology showing cloud connectivity, ISP links, firewalls, branch routers, switches, NAT and web cameras"
+    },
+    {
+      "id": "project-3",
+      "title": "Azure Cloud Security & Microsoft Sentinel",
+      "category": "Cloud Security",
+      "summary": "Azure lab with a domain controller and NSG, sending security telemetry to Microsoft Sentinel.",
+      "meta": "Azure Monitor Agent, Network Security & SIEM Integration",
+      "tools": [
+        "Microsoft Azure",
+        "Microsoft Sentinel"
+      ],
+      "body": "Built an Azure security lab with a virtual network and subnet containing a Windows Server domain controller and Windows workstation. Configured a Network Security Group for controlled access and used Azure Monitor Agent with a Data Collection Rule to send security telemetry to Microsoft Sentinel.",
+      "points": [
+        "Virtual network and subnet design (10.0.0.0/16 and 10.0.0.0/24)",
+        "Windows Server domain controller and Windows workstation",
+        "Network Security Group rules and RDP access control",
+        "Azure Monitor Agent and Data Collection Rule integration with Sentinel"
+      ],
+      "tags": [
+        "Azure",
+        "Cloud Security",
+        "NSG",
+        "Azure Monitor",
+        "Microsoft Sentinel",
+        "SIEM"
+      ],
+      "image": "assets/uploads/project-3.webp",
+      "alt": "Azure cloud security lab showing virtual network, subnet, domain controller, workstation, Network Security Group, Azure Monitor Agent and Microsoft Sentinel"
+    },
+    {
+      "id": "project-4",
+      "title": "AWS Cloud Compliance Automation",
+      "category": "Cloud Security",
+      "summary": "AWS Config, Lambda and OPA workflow for compliance checks with automated remediation.",
+      "meta": "Policy Evaluation & Automated Remediation Architecture",
+      "tools": [
+        "AWS Cloud Services"
+      ],
+      "body": "Designed an AWS compliance workflow that detects resource configuration changes, evaluates custom security rules through AWS Lambda and OPA, and supports automated remediation with AWS Systems Manager.",
+      "points": [
+        "AWS Config change detection and custom rule trigger",
+        "Lambda-based policy evaluation using the OPA engine",
+        "Policy storage in Amazon S3 and evaluation against AWS resources",
+        "Systems Manager Automation for remediation actions"
+      ],
+      "tags": [
+        "AWS Config",
+        "AWS Lambda",
+        "OPA",
+        "Amazon S3",
+        "Systems Manager",
+        "Cloud Compliance"
+      ],
+      "image": "assets/uploads/project-4.webp",
+      "alt": "AWS cloud compliance automation architecture showing AWS Config, Lambda, OPA policy evaluation, an S3 policy bucket and Systems Manager remediation"
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "title": "Freelancer",
+      "org": "Upwork · Independent Client Outreach",
+      "period": "2026 – Present",
+      "status": "Active",
+      "summary": "Building a freelance presence through Upwork and direct outreach, focusing on network and cloud security services.",
+      "points": [
+        "Identifying relevant security projects and client opportunities",
+        "Preparing proposals and reaching out to potential clients"
+      ],
+      "tags": [
+        "Network Security",
+        "Cloud Security",
+        "Client Outreach",
+        "Proposal Writing",
+        "Freelance Consulting"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "title": "Active Participant",
+      "org": "Cyber Jirga · Cybersecurity Server",
+      "period": "2026 – Present",
+      "status": "Active",
+      "summary": "Participating in Cyber Jirga's cybersecurity community activities and practical learning challenges focused on offensive and defensive security.",
+      "points": [
+        "Won a Capture The Flag (CTF) challenge",
+        "Won a security quiz competition"
+      ],
+      "tags": [
+        "Capture The Flag (CTF)",
+        "Security Quizzes",
+        "Offensive Security",
+        "Defensive Security",
+        "Cybersecurity Community"
+      ]
+    },
+    {
+      "id": "exp-3",
+      "title": "Security Researcher",
+      "org": "Cybersecurity Research",
+      "period": "June 2026 – September 2026",
+      "status": "Past",
+      "summary": "Researched threats, vulnerabilities and attack techniques, and how networks and cloud environments can be hardened against them.",
+      "points": [
+        "Practised hands-on testing and analysed findings",
+        "Documented practical ways to improve defences"
+      ],
+      "tags": [
+        "Threat Analysis",
+        "Vulnerability Research",
+        "Hands-on Testing",
+        "Security Hardening",
+        "Technical Documentation"
+      ]
+    },
+    {
+      "id": "exp-4",
+      "title": "Network Engineer",
+      "org": "Network Infrastructure",
+      "period": "January 2025 – March 2026",
+      "status": "Past",
+      "summary": "Designed, configured and troubleshot network infrastructure, keeping networks reliable, segmented and protected.",
+      "points": [
+        "Configured routing, switching, firewalls and secure remote access",
+        "Kept networks segmented and protected"
+      ],
+      "tags": [
+        "Routing & Switching",
+        "Firewall Configuration",
+        "Network Troubleshooting",
+        "VPN & Remote Access",
+        "Network Segmentation"
+      ]
+    },
+    {
+      "id": "exp-5",
+      "title": "Cybersecurity Analyst",
+      "org": "Skeler Security Enterprise Organization",
+      "period": "Internship",
+      "status": "Completed",
+      "summary": "Gained practical exposure to cybersecurity analysis in a professional internship environment, including understanding security risks, reviewing potential vulnerabilities and supporting security assessment workflows. Developed familiarity with reconnaissance and documenting observations to help improve the security of systems and networks.",
+      "points": [],
+      "tags": [
+        "Cybersecurity Analysis",
+        "Vulnerability Assessment",
+        "Security Risk Analysis",
+        "Reconnaissance",
+        "Security Reporting"
+      ]
+    }
+  ],
+  "certs": [
+    {
+      "id": "cert-1",
+      "title": "CCNA",
+      "issuer": "Cisco Networking Academy",
+      "link": "https://www.credly.com/badges/286b3a35-502e-45a7-9a41-f71c4b614f5c/public_url",
+      "image": "assets/uploads/cert-1.webp",
+      "alt": "CCNA certificate"
+    },
+    {
+      "id": "cert-2",
+      "title": "CyberOps Associate",
+      "issuer": "Cisco Networking Academy",
+      "link": "https://www.credly.com/badges/50dfb1b9-3f8a-4f58-8b15-92bcaafa138b/public_url",
+      "image": "assets/uploads/cert-2.webp",
+      "alt": "CyberOps Associate certificate"
+    },
+    {
+      "id": "cert-3",
+      "title": "Network Security",
+      "issuer": "Cisco Networking Academy",
+      "link": "https://www.credly.com/badges/0a5696b7-0e57-4a4e-9920-07ba9d9a5660/public_url",
+      "image": "assets/uploads/cert-3.webp",
+      "alt": "Network Security certificate"
+    },
+    {
+      "id": "cert-4",
+      "title": "Endpoint Security",
+      "issuer": "Cisco Networking Academy",
+      "link": "https://www.credly.com/badges/e49fb570-ad1b-4fd7-8d0d-162d24bb0c65/public_url",
+      "image": "assets/uploads/cert-4.webp",
+      "alt": "Endpoint Security certificate"
+    }
+  ],
+  "contact": {
+    "heading": "Get in Touch",
+    "text": "Ready to discuss your security needs or explore partnership opportunities? Reach out and let's build something secure together.",
+    "email": "zainabijaz6633@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/zainab-ijaz-mehar"
+  }
+}

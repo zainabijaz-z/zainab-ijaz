@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Admin | Zainab Ijaz</title><link rel="stylesheet" href="../assets/css/admin.css"></head>
+<body><div class="adm"><div id="status" role="status"></div>
+<form id="login" class="panel login"><h1>Portfolio Admin</h1>
+<label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+<label>6-digit code (authenticator app)<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="8"></label>
+<button class="btn primary">Sign in</button>
+<p class="fine">Your session ends automatically after 8 hours.</p></form>
+<div id="dash" hidden><div class="abar"><div id="tabs"></div><div><a class="btn sm" href="../index.html" target="_blank" rel="noopener">View site</a><button class="btn sm danger" id="out" type="button">Sign out</button></div></div>
+<h1 id="heading"></h1><div class="scroll" id="listbox"><table><tbody id="rows"></tbody></table></div>
+<h3 class="fh" id="formtitle"></h3><form id="edit" class="panel"><div id="fields"></div>
+<label class="chk" id="hidebox"><input type="checkbox" name="hidden"> Hide from website</label>
+<div class="acts"><button class="btn primary">Save and publish</button><button class="btn" type="button" id="cancel">Clear</button></div>
+<p class="fine">Changes go live after the site rebuilds, usually within a minute or two. If the repository is public, hidden items can still be read there.</p></form></div></div>
+<script src="../assets/js/admin.js"></script></body></html>
